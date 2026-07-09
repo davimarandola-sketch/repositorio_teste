@@ -118,6 +118,22 @@ header nav ul li a:hover {
     border-left: 5px solid #ffd700;
 }
 
+/* Estilização das Fotos dos Posts */
+.post-image-container {
+    width: 100%;
+    max-height: 350px;
+    overflow: hidden;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+.post-image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
 .post .date {
     font-size: 0.8rem;
     color: #888;
@@ -185,7 +201,7 @@ footer {
     color: #666;
 }
 
-/* Responsividade Básica */
+/* Responsividade */
 @media (max-width: 768px) {
     .container {
         flex-direction: column;
