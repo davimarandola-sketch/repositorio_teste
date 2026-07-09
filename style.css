@@ -1,0 +1,197 @@
+/* Configurações Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #121212;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+span {
+    color: #ffd700; /* Dourado */
+}
+
+/* Cabeçalho */
+header {
+    background-color: #1a1a1a;
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 2px solid #ffd700;
+}
+
+.header-container {
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header nav ul {
+    display: flex;
+    list-style: none;
+}
+
+header nav ul li {
+    margin-left: 20px;
+}
+
+header nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+header nav ul li a:hover {
+    color: #ffd700;
+}
+
+/* Banner Principal */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1508098682722-e99c43a406b2?q=80&w=1200') no-repeat center center/cover;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.hero-text h2 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.hero-text button {
+    background-color: #ffd700;
+    color: #000;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+    border-radius: 5px;
+    transition: transform 0.2s;
+}
+
+.hero-text button:hover {
+    transform: scale(1.05);
+}
+
+#frase-motivacional {
+    margin-top: 15px;
+    font-style: italic;
+    color: #ffd700;
+    font-weight: bold;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Layout Principal (Grid/Flex) */
+.container {
+    width: 80%;
+    margin: 40px auto;
+    display: flex;
+    gap: 40px;
+}
+
+.posts-section {
+    flex: 2;
+}
+
+.post {
+    background-color: #1a1a1a;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 8px;
+    border-left: 5px solid #ffd700;
+}
+
+.post .date {
+    font-size: 0.8rem;
+    color: #888;
+    margin-bottom: 10px;
+}
+
+.sidebar {
+    flex: 1;
+    background-color: #1a1a1a;
+    padding: 20px;
+    border-radius: 8px;
+    height: fit-content;
+}
+
+.stats-list {
+    list-style: none;
+    margin-top: 15px;
+}
+
+.stats-list li {
+    padding: 10px 0;
+    border-bottom: 1px solid #333;
+}
+
+/* Newsletter */
+.newsletter {
+    background-color: #ffd700;
+    color: #000;
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 40px;
+}
+
+.newsletter h3 {
+    font-size: 1.8rem;
+}
+
+.newsletter form {
+    margin-top: 20px;
+}
+
+.newsletter input {
+    padding: 10px;
+    width: 250px;
+    border: 1px solid #000;
+    border-radius: 5px;
+}
+
+.newsletter button {
+    padding: 10px 20px;
+    background-color: #000;
+    color: #ffd700;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Rodapé */
+footer {
+    background-color: #0a0a0a;
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9rem;
+    color: #666;
+}
+
+/* Responsividade Básica */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+    .header-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
